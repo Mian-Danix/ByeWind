@@ -28,7 +28,6 @@ const Navigation = ({ onMenuClick }: NavigationProps) => {
                 </h2>
             </div>
 
-            {/* Mobile: Menu + Title */}
             <div className="flex md:hidden h-full items-center gap-2">
 
 
@@ -38,9 +37,7 @@ const Navigation = ({ onMenuClick }: NavigationProps) => {
 
             </div>
 
-            {/* Right side (desktop only) */}
             <div className="hidden md:flex items-center gap-[1vw]">
-                {/* Search */}
                 <div className="flex items-center bg-gray-100 py-[.4vw] px-[1.25vw] rounded-2xl text-gray-500">
                     <CiSearch className="text-[1vw]" />
                     <input
@@ -54,7 +51,6 @@ const Navigation = ({ onMenuClick }: NavigationProps) => {
                 <ImBrightnessContrast className="cursor-pointer text-[1vw]" />
                 <FaClockRotateLeft className="cursor-pointer text-[1vw]" />
 
-                {/* Notifications */}
                 <FaBell
                     className="cursor-pointer hover:scale-110 transition text-[1vw]"
                     onClick={() => setShowNotification(true)}

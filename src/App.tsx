@@ -9,6 +9,7 @@ import MyProjects from "./views/MyProjects"
 import Price from "./views/Price"
 import Profile from "./views/Profile"
 import Projects from "./views/Projects"
+import Project from "./component/Tasks"
 
 const App = () => {
   const [sidebarOpen, setSidebarOpen] = useState(false)
@@ -40,7 +41,7 @@ const App = () => {
             <Navigation onMenuClick={() => setSidebarOpen(true)} />
           </div>
 
-          <main className="mt-[60px] p-6">
+          <main className="mt-[60px] md:mt-[3vw] md:p-[1.75vw] p-6">
             <Routes>
               <Route path="/user/overview" element={<OverView />} />
               <Route path="/user/order-list" element={<OrderList />} />
@@ -55,5 +56,6 @@ const App = () => {
     </Router>
   )
 }
+<Project />
 
 export default App

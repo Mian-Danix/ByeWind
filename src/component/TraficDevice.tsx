@@ -21,7 +21,7 @@ const TrafficByDevice = () => {
     return (
         <section className="bg-gray-50 md:p-[1.25vw] p-4 md:col-span-2 col-span-4  rounded-2xl shadow-md w-full md:h-[20vw] h-80">
             <h2 className="md:text-[1vw] text-base font-semibold md:mb-[1.25vw] mb-4">Traffic by Device</h2>
-            <ResponsiveContainer width="100%" height="100%">
+            <ResponsiveContainer width="100%" height="90%">
                 <BarChart data={data}>
                     <XAxis dataKey="name" axisLine={false} tickLine={false} />
                     <YAxis

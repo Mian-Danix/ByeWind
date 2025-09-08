@@ -3,12 +3,14 @@ import { FaArrowTrendUp } from "react-icons/fa6"
 import { IoFolderOpenOutline, IoPeopleOutline } from "react-icons/io5"
 import { MdTrendingDown } from "react-icons/md"
 import { TfiMenuAlt } from "react-icons/tfi"
-import ProjectStates from "../component/ProjectStates"
+import Tasks from "../component/Tasks"
+import TasksOverview from "../component/TasksOverview"
+import ChartComponent from "../component/ProjectStatus"
 
 const Projects = () => {
     return (
         <section >
-            <div className="flex items-center justify-between md:pb-[1.75vw] pb-6 bg-amber-300">
+            <div className="flex items-center justify-between md:pb-[1.75vw] pb-6 ">
                 <h2 className="md:text-[1vw] text-base">Projects</h2>
             </div>
 
@@ -71,7 +73,11 @@ const Projects = () => {
                 </div>
 
             </div>
-            <ProjectStates />
+            <div className="grid grid-cols-4 md:gap-[1.25vw] gap-4 pt-[1.25vw]">
+                <ChartComponent />
+                <Tasks />
+                <TasksOverview />
+            </div>
         </section>
     )
 }

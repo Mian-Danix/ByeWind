@@ -10,7 +10,7 @@ const TrafficByWebsite = () => {
     ];
 
     return (
-        <div className="bg-gray-50 md:p-[1.5vw] p-5 rounded-2xl md:w-[20vw] w-64 shadow-md">
+        <div className="bg-gray-50 md:p-[1.5vw] p-5 rounded-2xl md:col-span-1 col-span-4 w-full shadow-md">
             <h2 className="md:text-[1.2vw] text-lg font-semibold md:mb-[1.25vw] mb-4">Traffic by Website</h2>
             <ul className="md:space-y-[2vw]  space-y-8">
                 {traffic.map((item, i) => (
